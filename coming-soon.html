@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+  <title>Coming Soon — OatWood Vintage Hand Tools</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --color-dark:    #111518;
+      --color-brown:   #a8977b;
+      --color-brown-2: #7f715c;
+      --color-gray:    #3f4245;
+      --color-light:   #f4f4f5;
+      --color-muted:   #cbb899;
+      --color-white:   #ffffff;
+    }
+
+    html, body {
+      height: 100%;
+    }
+
+    body {
+      font-family: 'Source Sans 3', sans-serif;
+      font-weight: 300;
+      background-color: var(--color-dark);
+      color: var(--color-light);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ─── Hero ─────────────────────────────────────────── */
+    .hero {
+      position: relative;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 60px 24px 80px;
+      overflow: hidden;
+      background-image: url('https://oatwood.com/wp-content/uploads/2022/03/ricky-kharawala-4dVDBMAho8c-unsplash.jpeg');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-color: rgba(0, 0, 0, 0.62);
+      z-index: 0;
+    }
+
+    .hero > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ─── Logo ─────────────────────────────────────────── */
+    .logo-wrap {
+      margin-bottom: 52px;
+    }
+
+    .logo-wrap img {
+      width: 200px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+    /* ─── Eyebrow ──────────────────────────────────────── */
+    .eyebrow {
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      margin-bottom: 18px;
+    }
+
+    /* ─── Heading ──────────────────────────────────────── */
+    h1 {
+      font-family: 'Merriweather', serif;
+      font-weight: 700;
+      font-size: clamp(38px, 6vw, 70px);
+      line-height: 1.2;
+      color: var(--color-light);
+      margin-bottom: 24px;
+      max-width: 720px;
+    }
+
+    /* ─── Subtext ──────────────────────────────────────── */
+    .subtext {
+      font-size: clamp(16px, 2vw, 19px);
+      font-weight: 300;
+      color: var(--color-light);
+      max-width: 540px;
+      line-height: 1.7;
+      margin-bottom: 52px;
+      opacity: 0.88;
+    }
+
+    /* ─── Divider ──────────────────────────────────────── */
+    .divider {
+      width: 48px;
+      height: 2px;
+      background: var(--color-brown);
+      margin: 0 auto 52px;
+    }
+
+    /* ─── Notify Form ──────────────────────────────────── */
+    .notify-form {
+      display: flex;
+      gap: 0;
+      width: 100%;
+      max-width: 440px;
+      border: 1.5px solid rgba(168, 151, 123, 0.45);
+    }
+
+    .notify-form input[type="email"] {
+      flex: 1;
+      background: rgba(255, 255, 255, 0.06);
+      border: none;
+      padding: 14px 20px;
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 15px;
+      font-weight: 300;
+      color: var(--color-light);
+      outline: none;
+      min-width: 0;
+    }
+
+    .notify-form input[type="email"]::placeholder {
+      color: rgba(244, 244, 245, 0.45);
+    }
+
+    .notify-form button {
+      background: var(--color-brown);
+      border: none;
+      padding: 14px 24px;
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-dark);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.2s ease;
+    }
+
+    .notify-form button:hover {
+      background: var(--color-brown-2);
+      color: var(--color-white);
+    }
+
+    /* ─── Features strip ───────────────────────────────── */
+    .strip {
+      background: var(--color-white);
+      padding: 50px 40px;
+    }
+
+    .strip-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px;
+      text-align: center;
+    }
+
+    .feature-icon {
+      font-size: 36px;
+      line-height: 1;
+      margin-bottom: 14px;
+      color: var(--color-brown);
+    }
+
+    .feature-title {
+      font-family: 'Merriweather', serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--color-dark);
+      margin-bottom: 8px;
+    }
+
+    .feature-desc {
+      font-size: 14px;
+      color: var(--color-gray);
+      line-height: 1.6;
+    }
+
+    /* ─── Footer ───────────────────────────────────────── */
+    footer {
+      background: var(--color-dark);
+      text-align: center;
+      padding: 24px;
+      font-size: 13px;
+      color: rgba(244, 244, 245, 0.35);
+      letter-spacing: 0.04em;
+      border-top: 1px solid rgba(168, 151, 123, 0.15);
+    }
+
+    footer a {
+      color: var(--color-brown);
+      text-decoration: none;
+    }
+
+    /* ─── Responsive ───────────────────────────────────── */
+    @media (max-width: 640px) {
+      .strip-inner {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .notify-form {
+        flex-direction: column;
+        border: none;
+        gap: 10px;
+      }
+
+      .notify-form input[type="email"] {
+        border: 1.5px solid rgba(168, 151, 123, 0.45);
+      }
+
+      .notify-form button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+
+    <div class="logo-wrap">
+      <img
+        src="https://oatwood.com/wp-content/uploads/2022/03/LogoMakr-99VOTv.png"
+        alt="OatWood Vintage Hand Tools"
+      >
+    </div>
+
+    <p class="eyebrow">Something good is coming</p>
+
+    <h1>A New Chapter for Old Tools</h1>
+
+    <div class="divider"></div>
+
+    <p class="subtext">
+      We're putting the finishing touches on a brand new OatWood — the same carefully sourced vintage hand tools, with a sharper, smoother experience.
+    </p>
+
+    <form class="notify-form" onsubmit="handleSubmit(event)">
+      <input
+        type="email"
+        placeholder="Your email address"
+        aria-label="Email address"
+        required
+      >
+      <button type="submit">Notify Me</button>
+    </form>
+
+  </section>
+
+  <!-- ── STRIP ── -->
+  <div class="strip">
+    <div class="strip-inner">
+
+      <div class="feature">
+        <div class="feature-icon">✦</div>
+        <div class="feature-title">Vintage Quality</div>
+        <p class="feature-desc">Smoothing planes, jack planes, block planes and more — sourced, cleaned and tested.</p>
+      </div>
+
+      <div class="feature">
+        <div class="feature-icon">✦</div>
+        <div class="feature-title">UK Shop</div>
+        <p class="feature-desc">We're based in the UK and ship nationwide. Every tool is described honestly.</p>
+      </div>
+
+      <div class="feature">
+        <div class="feature-icon">✦</div>
+        <div class="feature-title">Classic Craftsmanship</div>
+        <p class="feature-desc">Tools built to last a century. Still the finest way to work wood by hand.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    &copy; 2026 OatWood Vintage Hand Tools &nbsp;·&nbsp;
+    <a href="mailto:hello@oatwood.com">hello@oatwood.com</a>
+  </footer>
+
+  <script>
+    function handleSubmit(e) {
+      e.preventDefault();
+      const input = e.target.querySelector('input[type="email"]');
+      const btn = e.target.querySelector('button');
+      btn.textContent = 'Thanks!';
+      btn.style.background = '#7f715c';
+      btn.style.color = '#ffffff';
+      input.value = '';
+      input.disabled = true;
+      btn.disabled = true;
+    }
+  </script>
+
+</body>
+</html>
